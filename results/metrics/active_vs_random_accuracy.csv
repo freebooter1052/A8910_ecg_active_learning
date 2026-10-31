@@ -1,0 +1,5 @@
+model,Active Learning,Random Sampling,delta_pts
+Naive Bayes,0.1919,0.3124,-12.0524
+Neural Network,0.8189,0.8162,0.2757
+Random Forest,0.9091,0.9108,-0.1711
+SVM,0.9043,0.8935,1.0788

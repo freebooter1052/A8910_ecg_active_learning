@@ -1,0 +1,59 @@
+--- cell 2 ---
+wfdb 4.3.1 | modAL available: True
+
+--- cell 6 ---
+All records already cached in g:\ML PROJECT\data\mitdb
+Done in 0.0s
+
+--- cell 11 ---
+Segmentation done in 2.1s
+DS1 beats: (50969, 300) {np.str_('N'): 45824, np.str_('S'): 943, np.str_('V'): 3788, np.str_('F'): 414}
+DS2 beats: (49661, 300) {np.str_('N'): 44218, np.str_('S'): 1836, np.str_('V'): 3219, np.str_('F'): 388}
+Feature dimension: 304
+
+--- cell 20 ---
+t-SNE done in 4.9s
+
+--- cell 22 ---
+Seed set: 516 beats {np.str_('N'): 458, np.str_('V'): 38, np.str_('S'): 10, np.str_('F'): 10}
+Streaming pool: 50453 beats in 26 chunks of ≤2000
+Query budget per chunk: 200 beats
+
+--- cell 30 ---
+[    two_stage_bt] chunk  5/26 | labelled  1516 (3.0%) | OA 0.899 | G-mean 0.178 | queried {np.str_('N'): 136, np.str_('V'): 40, np.str_('S'): 16, np.str_('F'): 8} | 2s
+[    two_stage_bt] chunk 10/26 | labelled  2516 (4.9%) | OA 0.915 | G-mean 0.259 | queried {np.str_('N'): 145, np.str_('V'): 42, np.str_('S'): 10, np.str_('F'): 3} | 5s
+[    two_stage_bt] chunk 15/26 | labelled  3516 (6.9%) | OA 0.921 | G-mean 0.293 | queried {np.str_('V'): 39, np.str_('N'): 145, np.str_('S'): 10, np.str_('F'): 6} | 7s
+[    two_stage_bt] chunk 20/26 | labelled  4516 (8.9%) | OA 0.924 | G-mean 0.314 | queried {np.str_('V'): 43, np.str_('N'): 144, np.str_('S'): 9, np.str_('F'): 4} | 9s
+[    two_stage_bt] chunk 25/26 | labelled  5516 (10.8%) | OA 0.926 | G-mean 0.316 | queried {np.str_('V'): 32, np.str_('S'): 10, np.str_('N'): 154, np.str_('F'): 4} | 12s
+[    two_stage_bt] chunk 26/26 | labelled  5561 (10.9%) | OA 0.926 | G-mean 0.312 | queried {np.str_('N'): 31, np.str_('S'): 4, np.str_('V'): 9, np.str_('F'): 1} | 12s
+[two_stage_entropy] chunk  5/26 | labelled  1516 (3.0%) | OA 0.897 | G-mean 0.192 | queried {np.str_('V'): 36, np.str_('F'): 9, np.str_('N'): 132, np.str_('S'): 23} | 2s
+[two_stage_entropy] chunk 10/26 | labelled  2516 (4.9%) | OA 0.914 | G-mean 0.237 | queried {np.str_('N'): 149, np.str_('V'): 37, np.str_('S'): 10, np.str_('F'): 4} | 4s
+[two_stage_entropy] chunk 15/26 | labelled  3516 (6.9%) | OA 0.919 | G-mean 0.287 | queried {np.str_('V'): 38, np.str_('N'): 143, np.str_('S'): 11, np.str_('F'): 8} | 7s
+[two_stage_entropy] chunk 20/26 | labelled  4516 (8.9%) | OA 0.923 | G-mean 0.303 | queried {np.str_('V'): 43, np.str_('S'): 12, np.str_('N'): 141, np.str_('F'): 4} | 9s
+[two_stage_entropy] chunk 25/26 | labelled  5516 (10.8%) | OA 0.924 | G-mean 0.298 | queried {np.str_('N'): 156, np.str_('V'): 31, np.str_('S'): 10, np.str_('F'): 3} | 13s
+[two_stage_entropy] chunk 26/26 | labelled  5561 (10.9%) | OA 0.925 | G-mean 0.293 | queried {np.str_('N'): 30, np.str_('S'): 3, np.str_('V'): 10, np.str_('F'): 2} | 13s
+[          random] chunk  5/26 | labelled  1516 (3.0%) | OA 0.887 | G-mean 0.000 | queried {np.str_('V'): 18, np.str_('N'): 178, np.str_('S'): 2, np.str_('F'): 2} | 0s
+[          random] chunk 10/26 | labelled  2516 (4.9%) | OA 0.904 | G-mean 0.000 | queried {np.str_('N'): 184, np.str_('V'): 9, np.str_('F'): 1, np.str_('S'): 6} | 0s
+[          random] chunk 15/26 | labelled  3516 (6.9%) | OA 0.912 | G-mean 0.000 | queried {np.str_('V'): 10, np.str_('N'): 185, np.str_('S'): 4, np.str_('F'): 1} | 1s
+[          random] chunk 20/26 | labelled  4516 (8.9%) | OA 0.916 | G-mean 0.000 | queried {np.str_('N'): 178, np.str_('V'): 17, np.str_('S'): 3, np.str_('F'): 2} | 1s
+[          random] chunk 25/26 | labelled  5516 (10.8%) | OA 0.919 | G-mean 0.000 | queried {np.str_('N'): 179, np.str_('V'): 16, np.str_('S'): 5} | 1s
+[          random] chunk 26/26 | labelled  5561 (10.9%) | OA 0.919 | G-mean 0.000 | queried {np.str_('N'): 39, np.str_('V'): 5, np.str_('S'): 1} | 1s
+
+--- cell 35 ---
+{'OA': 0.924, 'Gmean': 0.0, 'macroF1': 0.5122, 'Se_N': np.float64(0.9656), 'Se_S': np.float64(0.1874), 'Se_V': np.float64(0.8829), 'Se_F': np.float64(0.0)}
+
+--- cell 40 ---
+Labelled beats used: 5561 / 50969 (10.91% of DS1)
+
+              precision    recall  f1-score   support
+
+           N     0.9652    0.9631    0.9642     44218
+           S     0.5205    0.2631    0.3495      1836
+           V     0.6871    0.9037    0.7806      3219
+           F     0.0422    0.0412    0.0417       388
+
+    accuracy                         0.9262     49661
+   macro avg     0.5537    0.5428    0.5340     49661
+weighted avg     0.9235    0.9262    0.9223     49661
+
+G-mean: 0.3117

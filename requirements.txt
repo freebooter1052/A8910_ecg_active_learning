@@ -1,1 +1,15 @@
-# list all libraries here, one per line
+numpy>=2.2
+pandas>=3.0
+scikit-learn==1.9.0
+scipy>=1.16
+matplotlib>=3.10
+seaborn>=0.13
+wfdb>=4.3
+joblib>=1.4
+pyarrow>=20
+modAL-python>=0.4.1
+streamlit>=1.50
+plotly>=6.0
+reportlab>=4.0
+ipython>=8.0
+notebook>=7.0
