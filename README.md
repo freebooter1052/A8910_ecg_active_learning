@@ -2,7 +2,7 @@
 
 ## Course Details
 - Course: ML & Applications Lab
-- Programme: M.Tech (Data Science / AI-ML)
+- Programme: M.Tech Computer Science and Engineering( AI-ML)
 - Assessment: A8, A9 and A10
 - Faculty: Dr. Sanjiban S Roy
 
